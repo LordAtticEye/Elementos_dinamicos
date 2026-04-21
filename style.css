@@ -1,0 +1,29 @@
+body {
+  font-family: Arial;
+}
+
+.oculto {
+  display: none;
+}
+
+.caja {
+  width: 100px;
+  height: 100px;
+  background: red;
+  margin: 20px;
+}
+
+.scroll-box {
+  margin-top: 600px;
+  opacity: 0;
+  transition: 1s;
+}
+
+.visible {
+  opacity: 1;
+}
+
+.carrusel img {
+  width: 200px;
+  display: none;
+}
